@@ -5,7 +5,7 @@
 * realizo por Deybi Torres en su practica profesional.
 * Este sistema ayudara al control de capacitacion y personal dentro de las instalaciones.
 
-* Click aqui para ver el Diseño en Figma 
+* Click aqui para ver el proyecto Diseño en Figma 
 * https://www.figma.com/file/3mCIhMTXwvO772Y17nwX8r/Capacitaciones-lfc?type=design&t=krEOEACeE4OfKNm9-1
 
 1-
